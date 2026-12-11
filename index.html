@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Praktikum jQuery Logic</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f2f2f2; margin: 0; padding: 18px; }
+        h1, h2, .subjudul { text-align: center; }
+        section { background: white; max-width: 800px; margin: 0 auto 20px; padding: 20px; border-radius: 8px; }
+        input { display: block; width: 93%; padding: 11px; border: 1px solid #777; }
+        button { background: #2563eb; color: white; border: none; border-radius: 5px; padding: 10px 15px; margin-top: 13px; cursor: pointer; }
+        #hasilNilai, #pesanStok { font-weight: bold; }
+        .kotak, .barang { background: #e5e7eb; border-radius: 5px; padding: 15px; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Praktikum jQuery Logic</h1>
+    <p class="subjudul">Belajar IF ELSE dan EACH menggunakan jQuery</p>
+
+    <section>
+        <h2>1. Cek Kelulusan Mahasiswa</h2>
+        <input type="number" id="nilai" placeholder="Masukkan nilai 0-100">
+        <button id="cekNilai">Cek Nilai</button>
+        <p id="hasilNilai"></p>
+    </section>
+
+    <section>
+        <h2>2. Perulangan EACH</h2>
+        <div class="kotak">Pemrograman Web</div>
+        <div class="kotak">Basis Data</div>
+        <div class="kotak">Algoritma</div>
+        <div class="kotak">Jaringan</div>
+        <button id="ubahWarna">Ubah Semua Warna</button>
+    </section>
+
+    <section>
+        <h2>3. Cek Stok Barang</h2>
+        <div class="barang" data-stok="0">Laptop - Stok: 0</div>
+        <div class="barang" data-stok="3">Mouse - Stok: 3</div>
+        <div class="barang" data-stok="5">Keyboard - Stok: 5</div>
+        <div class="barang" data-stok="10">Monitor - Stok: 10</div>
+        <button id="cekStok">Cek Stok</button>
+        <p id="pesanStok"></p>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
